@@ -1,0 +1,60 @@
+# Terraform
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/*.tfvars
+terraform/tfplan
+!terraform/terraform.tfvars.example
+
+# Python
+lambda_functions/**/__pycache__/
+lambda_functions/**/*.pyc
+lambda_functions/**/.pytest_cache/
+lambda_functions/**/venv/
+lambda_functions/**/.venv/
+
+# Lambda deployment packages
+lambda_functions/**/*.zip
+
+# Lambda dependencies (installed via pip install -t .)
+# Exclude all installed packages but keep our code
+lambda_functions/**/bin/
+lambda_functions/**/boto3/
+lambda_functions/**/botocore/
+lambda_functions/**/s3transfer/
+lambda_functions/**/jmespath/
+lambda_functions/**/urllib3/
+lambda_functions/**/requests/
+lambda_functions/**/certifi/
+lambda_functions/**/charset_normalizer/
+lambda_functions/**/idna/
+lambda_functions/**/dateutil/
+lambda_functions/**/python_dateutil/
+lambda_functions/**/six.py
+lambda_functions/**/*.dist-info/
+lambda_functions/**/*.egg-info/
+
+# Keep only our Lambda code and requirements.txt
+!lambda_functions/**/lambda_function.py
+!lambda_functions/**/requirements.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.py
+*.txt
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Git
+.git/
